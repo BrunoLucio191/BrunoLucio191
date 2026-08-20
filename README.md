@@ -1,25 +1,22 @@
-# Hi, I'm Bruno Prado 👋
+# Bruno Prado
 
-Electrical Engineering student at UFMA and a web/backend developer.
-I enjoy building practical software solutions and learning about infrastructure, automation, cloud technologies, and observability.
+<samp>Electrical Engineering student at UFMA. I work mostly with web development and like understanding the infrastructure behind the applications I build.</samp>
 
-## Tech Stack
+<samp>At Insight Empresa Júnior, I developed the company's portfolio website and currently contribute to a web platform for controlling air-conditioning systems. I also participate in DarktLab's Web Development and Computer Vision clubs.</samp>
 
-- Backend: Python, FastAPI, Node.js, Express
-- Frontend: TypeScript, React, Next.js, TanStack, HTML, CSS
-- Database: PostgreSQL, SQL
-- Tools & Platforms: Docker, Git, Linux, macOS
+## Projects
 
-## Featured Projects
+- <samp>[Melanoma detection](https://github.com/BrunoLucio191/melanoma-detection) — Machine learning project for detecting melanoma in medical images.</samp>
+- <samp>Air-conditioning control platform — Web application currently being developed with Insight Empresa Júnior.</samp>
+- <samp>[Obsync](https://github.com/BrunoLucio191/obsync) — Obsidian plugin for collaborative editing with role-based permissions.</samp>
+- <samp>Insight portfolio — Website developed to present the company's services and projects.</samp>
 
-- **Air Conditioning Control Platform** *(in progress)* — Web platform being developed with Insight Empresa Júnior for managing air-conditioning systems.
-- **Melanoma Detection with Machine Learning** — Completed machine learning project focused on detecting melanoma from medical images.
-- **Insight Portfolio Website** — Portfolio website developed for Insight Empresa Júnior.
-- **Obsidian Collaborative Editing Plugin** — Obsidian plugin that enables collaborative editing with role-based access control.
+## Technologies
 
-## Currently Learning
+<samp>TypeScript · React · Next.js · TanStack · Node.js · Express</samp><br>
+<samp>Python · FastAPI · PostgreSQL · SQL</samp><br>
+<samp>Docker · Git · Linux · macOS</samp>
 
-- DevOps fundamentals, CI/CD, containers, and observability
-- Web development and computer vision through DarktLab clubs
+## Contact
 
-📫 Contact: brunoestudos6@gmail.com
+<samp>[brunoestudos6@gmail.com](mailto:brunoestudos6@gmail.com)</samp>
